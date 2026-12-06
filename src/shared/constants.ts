@@ -54,6 +54,12 @@ export const myMiniProjects: IMyMiniProjects[] = [
     description: "Трекер гитарных практик",
     link: "/grind",
   },
+  {
+    id: 5,
+    title: "Pulse Mart",
+    description: "Маркет с лимитированными дропами",
+    link: "/pulse",
+  },
 ];
 
 export const educationAndHobbies: IEducationAndHobbies[] = [
