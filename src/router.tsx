@@ -5,6 +5,7 @@ import Nikey from "./pages/Nikey";
 import Drivich from "./pages/Drivich";
 import Eternal from "./pages/Eternal";
 import Grind from "./pages/Grind";
+import Pulse from "./pages/Pulse";
 
 const basename = "/portfolio-resume/";
 
@@ -19,6 +20,7 @@ export const router = createBrowserRouter(
         { path: "drivich", element: <Drivich /> },
         { path: "eternal", element: <Eternal /> },
         { path: "grind", element: <Grind /> },
+        { path: "pulse", element: <Pulse /> },
       ],
     },
   ],
