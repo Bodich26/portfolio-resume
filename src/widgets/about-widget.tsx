@@ -29,13 +29,13 @@ export const AboutWidget = () => {
         </span>
         <div className="flex gap-3 justify-between items-center">
           <CustomButton
-            text={"CV №1"}
-            href="docs/Zhukov_Bogdan_CV_№1.pdf"
+            text={"CV RU"}
+            href="docs/Zhukov-Bogdan-Front-End-CV-RU.pdf"
             download
           />
           <CustomButton
-            text={"CV №2"}
-            href="docs/Zhukov_Bogdan_CV_№2.pdf"
+            text={"CV EN"}
+            href="docs/Zhukov-Bogdan-Front-End-CV-EN.pdf"
             download
           />
         </div>
